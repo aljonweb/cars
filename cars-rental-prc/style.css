@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+
+nav{
+    
+    width: 100%;
+    padding: 1rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+}
+nav .nav-group{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-right: 50px;
+    
+}
+
+
+.logo{
+    
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-right: 20px;
+    text-shadow: 0 0 5px #b82626;
+    
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 2rem;
+}
+ul li a{
+    position: relative;
+    font-size: 0.9em;
+    font-weight: 500;
+    text-decoration: none;
+    color: #340505;
+    transition: 0.3s;
+}
+ul li a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    position: absolute;
+    background: #652121;
+    bottom: -4px;
+    left: 0;
+    transition: 0.3s;
+}
+ul li a:hover::after{
+    width: 100%;
+}
+.btns{
+    display: flex;
+    gap: 1rem;
+    
+}
+
+.btn{
+    padding: 0.4rem 1.1rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.70rem;
+    background: #ae2c1f;
+    color: rgba(255, 255, 255, 0.958);
+    box-shadow: 0 0 1px #a81212;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    width: 7vw;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    
+}
+.btn img{
+    width: 1.5vw;
+    height: 3.0vh;
+}
+.btn:hover{
+    background: #fd7c07;
+    box-shadow: 0 0 10px #ff0000;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 60px;
+}
+
+.search-bar{
+    width: 100%;
+    height: 1vh;
+    background: rgba(0, 0, 0, 0.262);
+    display: flex;
+    align-items: center;
+    border-radius: 60px;
+    padding: 25px 10px;
+    backdrop-filter: blur(4px) saturate(180%);
+    
+}
+.search-bar input{
+    background: transparent;
+    flex: 1;
+    border: 0;
+    outline: none;
+    padding: 24px 20px;
+    font-size: 20px;
+    color: #ffffffe3;
+
+}
+::placeholder{
+    color: #3405055d;
+    font-size: 1rem;
+    background: none;
+}
+.search-bar button img{
+    width: 20px;
+}
+.search-bar button{
+    border: 0;
+    border-radius: 60%;
+    width: 35px;
+    height: 35px;
+    background: #ae2c1f;
+    cursor: pointer;
+}
+.banner-cont{
+    background-image: url(image/banner1.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+    object-fit: cover;
+    background-position: top;
+    height: 97vh;
+}
+
+
+.app-store{
+    
+    width: 50%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    margin-left: 7%;
+    
+    
+    
+}
+.app-store .text-cont{
+    display: flex;
+    width: 100%;
+    height: 7vh;
+    gap: 1rem;
+   
+}
+.app-store .text-cont .carddd{
+    width: 130px;
+    background: #ae2c1f;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+    
+}
+.app-store .text-cont .cardd{
+    width: 140px;
+    background: #ae2c1f;
+    border-radius: 10px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+    padding-left: 1px;
+    
+}
+.app-store .text-cont .cardd img{
+    width: 30px;
+   
+}
+.app-store img{
+    width: 150px;
+    cursor: pointer;
+    display: block;
+}
+
+.app-store .image{
+
+    display: flex;
+}
+.form-container form{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 1rem;
+    position: absolute;
+    bottom: 4rem;
+    left: 100px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 0.5rem;
+    margin-left: 40%;
+    
+
+}
+.form-container ::placeholder{
+    color: rgba(106, 105, 105, 0.489);
+}
+.form-container span{
+    color: black;
+    font-weight: 500;
+    
+}
+.input-box{
+    flex: 1 1 7rem;
+    display: flex;
+    flex-direction: column;
+}
+.input-box input{
+    padding: 1px;
+    outline: none;
+    border: none;
+    background: rgb(254, 254, 254);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+}
+.features{
+     background-image: linear-gradient(to right, #ffffff,#cbb8b7,#ec535e);
+    width: 100%;
+    padding: 30px 35px;
+   
+
+}
+.features .what{
+    padding: 20px;
+    margin-bottom: 50px;
+    background: #cbb8b7;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    margin-left: 230px;
+}
+.features h1{
+    
+    text-align: center;
+    
+}
+.features p{
+    text-align: center;
+    color: black;
+}
+.feature-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+    gap: 70px;
+    margin-bottom: 30px;
+   
+}
+.feature-card{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background: #cbb8b7;
+    align-items: center;
+    padding: 40px 50px;
+    border-radius: 20px;
+}
+.feature-card img{
+    width: 80px;
+    display: block;
+    
+}
+.feature-card:hover{
+    background-color: #a81212;
+}
+
+.how-cont{
+    display: flex;
+    padding: 50px;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.how-card{
+    text-align: center;
+    background: #cbb8b7;
+    padding: 15px 30px;
+    border-radius: 10px;
+}
+.how-card h2{
+    color: #340505;
+    font-weight: 1000;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    
+}
+.how-card:hover{
+    background-color: #a81212;
+    
+  
+}
+.feature-contents{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+    gap: 70px;
+   
+}
+.feature-cards{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background: #cbb8b7;
+    align-items: center;
+    padding: 30px 50px;
+    border-radius: 20px;
+}
+.feature-cards h1{
+    font-size: 4rem;
+    height: 20vh;
+    
+}
+.feature-cards:hover{
+    background-color: #a81212;
+     
+}
+
+.carousel{
+    margin: 20px auto;
+    width: 99%;
+    display: flex;
+    overflow-x: auto;
+    background-color: #c63f3f;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+    animation: spin 16s infinite linear;
+    padding-right: 1em;
+}
+.card{
+    flex: 0 0 5em;
+}
+.card img{
+    width: 400px;
+}
+
+@keyframes spin{
+    from{translate: 0;}
+    to{translate: -100%;}
+
+}
+footer{
+    
+    background-color: #a81212;
+    width: 100%;
+    padding: 37px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer{
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    padding: 3px;
+}
+.footer .h1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 4vh;
+    gap: 30px;
+    
+}
+.footer .h1 img{
+    width: 100px;
+    background-color: #ffffff;
+    
+}
+.footer h1{
+    font-size: 15px;
+    
+}
+.footer-cont{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.footer-cont img{
+    width: 27px;
+    
+}
+
+.cars-sec{
+    background-image: url(image/cars-banner.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+   
+}
